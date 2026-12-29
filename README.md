@@ -1,10 +1,16 @@
 # atlas-125-buffer-uppercut
 
-16 momentary performance pads (repeat, reverse, tape-stop, pitch, vinyl wear) chained in press order
+**Buffer chain** · Perform buffer effects from sixteen MIDI pads.
+
+![Atlas 125 Buffer chain CLAP editor with Repeat, Reverse, Brake and Wear controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [piducancore/buffer-uppercut](https://github.com/piducancore/buffer-uppercut) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 16 momentary performance pads (repeat, reverse, tape-stop, pitch, vinyl wear) chained in press order
 
 ## Download (Linux & macOS CLAP)
 

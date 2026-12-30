@@ -1,6 +1,6 @@
 [package]
 name = "atlas-125-buffer-uppercut"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "16 momentary performance pads (repeat, reverse, tape-stop, pitch, vinyl wear) chained in press order"
